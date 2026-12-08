@@ -16,6 +16,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/victormedeiros95"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://victor-medeiros-cv.web.app/"><img src="https://img.shields.io/badge/CV-Online-2563eb?style=flat&logo=googlechrome&logoColor=white" alt="CV" /></a>
+  <a href="https://vmtech95.com/"><img src="https://img.shields.io/badge/VMTech-vmtech95.com-0f766e?style=flat&logo=angular&logoColor=white" alt="VMTech website" /></a>
   <a href="mailto:victor.leitao95@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -121,7 +122,7 @@ Frontend Tech Lead with **9+ years** of experience building enterprise web and m
 | [**Holy Bible**](https://holy-bible-ai.web.app/) | Bible study app with several versions and languages, bookmarks and AI analysis of each verse's context, with Google sign-in and sync. | Next.js · Genkit · Gemini · Firebase · Tailwind CSS |
 <!-- /cv:projects -->
 
-Also: the [Interactive CV](https://victor-medeiros-cv.web.app/) itself (trilingual, with ATS-friendly PDF and DOCX generated in the browser) and [Interview Prep](https://front-prep.web.app/), an interview guide for Frontend and Tech Lead roles.
+Also: [VMTech](https://vmtech95.com/), my site about frontend architecture, apps and AI for companies (static Angular in PT/EN/ES, strict CSP and WCAG 2.2 AA); the [Interactive CV](https://victor-medeiros-cv.web.app/) itself (trilingual, with ATS-friendly PDF and DOCX generated in the browser); and [Interview Prep](https://front-prep.web.app/), an interview guide for Frontend and Tech Lead roles.
 
 ---
 
