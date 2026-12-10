@@ -25,7 +25,7 @@
 ## About Me
 
 <!-- cv:about -->
-Frontend Tech Lead with **9+ years** of experience building enterprise web and mobile applications for consulting clients, from architecture to production. Specialized in **Angular** and **Ionic**, also working with **React** and **Node.js**. I build Design Systems, set up CI/CD and automated quality gates, and lead distributed teams in English, Spanish and Portuguese. I use **GitHub Copilot and AI agents** in daily work for code review, tests and refactoring. Clients include **Thomson Reuters**, **Accenture/C6 Bank** and **Qodeture**, where I cut production defects through i18n work and moved releases from monthly to weekly.
+Frontend Tech Lead with **9+ years** of experience building enterprise web and mobile applications for consulting clients, from architecture to production. Specialized in **Angular** and **Ionic**, also working with **React** and **Node.js**. I build Design Systems, set up CI/CD and automated quality gates, and lead distributed teams in English, Spanish and Portuguese. I use **GitHub Copilot and AI agents** in daily work for code review, tests and refactoring. Currently at **Qodeture**, after consulting for **Thomson Reuters** and **Accenture/C6 Bank**. I cut production defects through i18n work and moved releases from monthly to weekly.
 <!-- /cv:about -->
 
 ---
@@ -103,7 +103,8 @@ Frontend Tech Lead with **9+ years** of experience building enterprise web and m
 <!-- cv:experience -->
 | Period | Role | Company |
 | --- | --- | --- |
-| 10/2021 - Present | Frontend Consultant & Technical Leader | **Ilegra** · Campina Grande, PB (Remote) |
+| 10/2026 - Present | Frontend Consultant & Technical Leader | **Qodeture** · Campina Grande, PB (Remote) |
+| 10/2021 - 09/2026 | Frontend Consultant & Technical Leader | **Ilegra** · Campina Grande, PB (Remote) |
 | 04/2021 - 10/2021 | Frontend Architect & Consultant | **Icon Solutions Brasil** · Remote |
 | 10/2017 - 03/2024 | Senior Frontend Developer & Specialist | **Stefanini Labs** · Campina Grande, PB |
 | 03/2017 - 10/2017 | Web & Mobile Frontend Developer | **LTI Unifacisa** · Campina Grande, PB |
