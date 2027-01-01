@@ -9,7 +9,7 @@
 <h1 align="center">José Victor Medeiros Leitão</h1>
 
 <p align="center">
-  <strong>Frontend Tech Lead &amp; Senior Consultant | 9+ Years | Angular, Ionic &amp; React Specialist</strong>
+  <strong>Frontend Tech Lead &amp; Senior Consultant | 10+ Years | Angular, Ionic &amp; React Specialist</strong>
 </p>
 <!-- /cv:header -->
 
@@ -25,7 +25,7 @@
 ## About Me
 
 <!-- cv:about -->
-Frontend Tech Lead with **9+ years** of experience building enterprise web and mobile applications for consulting clients, from architecture to production. Specialized in **Angular** and **Ionic**, also working with **React** and **Node.js**. I build Design Systems, set up CI/CD and automated quality gates, and lead distributed teams in English, Spanish and Portuguese. I use **GitHub Copilot and AI agents** in daily work for code review, tests and refactoring. Currently at **Qodeture**, after consulting for **Thomson Reuters** and **Accenture/C6 Bank**. I cut production defects through i18n work and moved releases from monthly to weekly.
+Frontend Tech Lead with **10+ years** of experience building enterprise web and mobile applications for consulting clients, from architecture to production. Specialized in **Angular** and **Ionic**, also working with **React** and **Node.js**. I build Design Systems, set up CI/CD and automated quality gates, and lead distributed teams in English, Spanish and Portuguese. I use **GitHub Copilot and AI agents** in daily work for code review, tests and refactoring. Currently at **Qodeture**, after consulting for **Thomson Reuters** and **Accenture/C6 Bank**. I cut production defects through i18n work and moved releases from monthly to weekly.
 <!-- /cv:about -->
 
 ---
